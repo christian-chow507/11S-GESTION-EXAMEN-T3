@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gestión Empresarial — TIC, SIA, Grupos y Liderazgo, Innovación | SÍNTESIS</title>
+<script>
+(function(){var t;try{t=localStorage.getItem('sint_tema')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';document.documentElement.dataset.theme=t})();
+function mjFail(){window.__mjFail=1;var b=document.getElementById('mj');if(b)b.hidden=false}
+MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'},
+startup:{pageReady:function(){var b=document.getElementById('mj');if(b)b.hidden=true;return MathJax.startup.defaultPageReady()}}};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.min.js" async onerror="mjFail()"></script>
+<style>
+:root{--bg:#F5F6F8;--sf:#fff;--tx:#1C2430;--mu:#5B6672;--bd:#DCE2EA;--az:#185FA5;--azo:#0E3E70;--azc:#EAF1FA;--ve:#2F8F4E;--vec:#EAF7EE;--am:#BA7517;--amc:#FFF6E8;--ro:#B0324A;--roc:#FDEEF1;--na:#FFA040;--nac:#FFF3E8;--nat:#8A4B00;--la:#7B5EA7;--lac:#F3EEFA;--nv:#042C53;--n1:#2F8F4E;--n2:#BA7517;--n3:#B0324A}
+[data-theme=dark]{--bg:#0F1620;--sf:#172131;--tx:#E6EDF5;--mu:#9AA8B8;--bd:#2B3A4E;--az:#6AB0F3;--azo:#BBD9F8;--azc:#14304D;--ve:#5CC07A;--vec:#10301E;--am:#E0A24A;--amc:#33260F;--ro:#F0788F;--roc:#3A1620;--na:#FFB060;--nac:#3A2812;--nat:#FFC888;--la:#B49BE0;--lac:#2A2040;--nv:#0A1A2E;--n1:#1E6B3A;--n2:#8A5A0F;--n3:#9C2B43}
+:root{--rc:14px;--rb:10px;--rt:8px;--ff:"Segoe UI",Roboto,-apple-system,Arial,sans-serif;--gap:16px}
+*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--ff)}
+h1,h2,h3,h4{margin:0 0 8px;line-height:1.2}p{margin:6px 0}a{color:var(--az)}
+.ic{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;flex:none}
+:focus-visible{outline:2px solid var(--na);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+#bar{position:sticky;top:0;z-index:50;background:var(--nv);color:#D6E4F5;padding-top:env(safe-area-inset-top)}
+.r1{display:flex;align-items:center;gap:10px;padding:8px 14px;flex-wrap:wrap}
+.lbl{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:#9FB6D0}
+#modes{display:flex;gap:6px;flex-wrap:wrap}
+.mb{border:1.5px solid transparent;background:#0E3E70;color:#D6E4F5;padding:6px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.mb.on{background:var(--ve);color:#fff}
+.tools{margin-left:auto;display:flex;gap:6px}
+.ib{background:#0E3E70;color:#D6E4F5;border:0;border-radius:8px;width:38px;height:38px;display:grid;place-items:center}
+#topnav{display:flex;gap:4px;overflow-x:auto;padding:0 10px 6px;white-space:nowrap}
+#topnav a{color:#B7C9DE;text-decoration:none;font-size:13.5px;font-weight:600;padding:6px 10px;border-radius:6px}
+#topnav a.on{background:#0E3E70;color:#fff}
+#mj{display:flex;gap:8px;align-items:center;background:var(--nac);color:var(--nat);border-bottom:2px solid var(--na);padding:8px 14px;font-size:14px}
+#mj button{margin-left:auto;background:none;border:0;color:inherit}
+.layout{max-width:1180px;margin:0 auto;padding:0 16px}
+#toc{margin:12px 0}#toc summary{cursor:pointer;font-weight:700;color:var(--azo)}#toc ol,#toc ul{margin:6px 0;padding-left:18px;font-size:14px}#toc a{text-decoration:none;color:var(--mu)}#toc a.on{color:var(--az);font-weight:700}
+.portada{background:linear-gradient(135deg,var(--nv),var(--azo) 60%,var(--az));color:#fff;border-radius:var(--rc);padding:34px 28px;margin:16px 0 22px}
+.marca{font-weight:800;letter-spacing:.28em;font-size:15px}.grado{margin-top:14px;color:#BBD9F8;font-weight:600}
+.portada h1{font-size:clamp(26px,4.5vw,40px);margin:4px 0 8px}.sub{max-width:640px;color:#D6E4F5}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.chip{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:20px;font-size:13px;font-weight:600}
+.linea{margin-top:12px;font-size:14px;color:#BBD9F8}.ids{margin-top:14px;font-size:11px;opacity:.7;word-break:break-all}
+.sec{margin-bottom:28px;scroll-margin-top:110px}.sec>h2{color:var(--azo);border-bottom:3px solid var(--az);padding-bottom:8px;margin-bottom:16px}
+.box{border-left:5px solid var(--az);background:var(--azc);border-radius:var(--rb);padding:12px 16px;margin:12px 0}
+.box h4{display:flex;gap:6px;align-items:center;font-size:14px}
+.b-t{background:var(--amc);border-color:var(--am)}.b-w{background:var(--nac);border:1.5px dashed var(--na);border-left-width:5px;color:var(--nat)}
+.b-e{background:var(--roc);border-color:var(--ro)}.b-ok{background:var(--vec);border-color:var(--ve)}.b-x{background:var(--lac);border-color:var(--la)}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--bd);padding:6px 9px;text-align:left}th{background:var(--azc);color:var(--azo)}
+svg{max-width:100%;height:auto}
+.item{background:var(--sf);border:1px solid var(--bd);border-radius:var(--rc);margin-bottom:18px;overflow:hidden;scroll-margin-top:110px}
+.item-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;color:#fff;background:var(--n1);font-weight:700}
+.item[data-nivel="2"] .item-h{background:var(--n2)}.item[data-nivel="3"] .item-h{background:var(--n3)}
+.nivel i{display:inline-block;width:5px;height:14px;border-radius:2px;background:rgba(255,255,255,.35);margin-right:2px;vertical-align:-2px}
+.item[data-nivel="1"] .nivel i:nth-child(1),.item[data-nivel="2"] .nivel i:nth-child(-n+2),.item[data-nivel="3"] .nivel i{background:#fff}
+.prob{margin-left:auto;display:flex;gap:5px;align-items:center;font-size:13px;border:1px solid rgba(255,255,255,.6);border-radius:20px;padding:2px 10px}
+.item-b{padding:14px 18px}.ancla{display:inline-block;background:var(--azc);color:var(--azo);border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600;margin-bottom:8px}
+.tgrow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px}
+.tg{display:inline-flex;align-items:center;gap:7px;background:var(--bg);color:var(--tx);border:1.5px solid var(--bd);border-radius:var(--rt);padding:8px 14px;font-size:14px;font-weight:600}
+.tg .chev{transition:transform .2s}.tg.open{background:var(--azc);border-color:var(--az);color:var(--azo)}.tg.open .chev{transform:rotate(90deg)}
+.tgp{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.tgp.open{grid-template-rows:1fr}
+.tgi{overflow:hidden;min-height:0;visibility:hidden;transition:visibility .25s}.tgp.open .tgi{visibility:visible}
+.tgp[data-p=exp] .tgi>div{background:var(--lac);border-left:4px solid var(--la)}.tgp[data-p=sol] .tgi>div{background:var(--bg);border-left:4px solid var(--az);counter-reset:p}
+.tgi>div{padding:12px 14px;margin-top:6px;border-radius:var(--rt);font-size:15px}
+.paso{border-left:3px solid var(--az);padding:4px 0 4px 14px;margin:10px 0;counter-increment:p}
+.paso:before{content:counter(p);display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--az);color:var(--sf);font-size:12px;font-weight:700;margin-right:8px}
+.cheat{background:var(--nv);color:#E6EEF7;border-radius:var(--rc);padding:22px}.cheat h2{color:#fff;border:0}
+.cheat table{color:var(--tx)}
+#minimap{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:40;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:10px 8px;display:flex;flex-direction:column;gap:6px;max-height:70vh;overflow:auto}
+#minimap a{width:11px;height:11px;border-radius:50%;background:var(--bd)}#minimap a.seen{background:var(--az)}
+#mm-t{position:fixed;right:10px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:41;width:44px;height:44px;border-radius:50%;border:0;background:var(--az);color:var(--sf);display:grid;place-items:center}
+footer{padding:24px 0 30px;text-align:center;font-size:12px;color:var(--mu);word-break:break-all}
+dialog{border:0;border-radius:14px;padding:22px;max-width:420px;background:var(--sf);color:var(--tx)}dialog::backdrop{background:rgba(0,0,0,.55)}
+.dbtn{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.dbtn>*{padding:10px 16px;border-radius:var(--rt);border:1.5px solid var(--bd);background:var(--bg);color:var(--tx);font-weight:600;text-decoration:none}
+.dbtn .pri{background:var(--az);border-color:var(--az);color:var(--sf)}
+#tour{position:fixed;inset:0;z-index:100}#hl{position:fixed;border:2px solid var(--na);border-radius:10px;box-shadow:0 0 0 9999px rgba(0,0,0,.62);pointer-events:none;transition:all .25s}
+#tip{position:fixed;width:min(320px,calc(100vw - 20px));background:var(--sf);color:var(--tx);border-radius:12px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+#tip h3{font-size:16px}#tp{font-size:12px;color:var(--mu)}
+@media(min-width:1100px){.layout{display:grid;grid-template-columns:minmax(0,1fr) 230px;column-gap:24px;padding-right:44px}#toc{order:2;position:sticky;top:120px;align-self:start;max-height:80vh;overflow:auto}}
+@media(max-width:899px){#minimap{display:none}}
+@media(max-width:699px){.portada{padding:26px 18px}.tg{flex:1 1 100%}.item-b{padding:12px}
+ dialog{margin:auto 0 0;max-width:100%;width:100%;border-radius:14px 14px 0 0}#tip{left:10px;right:10px;width:auto;bottom:calc(10px + env(safe-area-inset-bottom))}}
+@media(pointer:coarse){.mb,.tg{min-height:44px}.ib{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.noprint,#minimap,#mm-t,dialog,#tour,#mj{display:none!important}body{background:#fff}.layout{display:block;padding:0}
+ .tgp{grid-template-rows:1fr!important}.tgi{overflow:visible!important;visibility:visible!important}.item,.box,.portada{break-inside:avoid}
+ #s-cheat{break-before:page}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.pp .tgrow,.pp .tgp{display:none!important}.pp .item-b{min-height:130px}@page{margin:14mm}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+<symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M3 6h2M3 12h2M3 18h2"/></symbol>
+<symbol id="i-ojo" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+<symbol id="i-bombilla" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z"/></symbol>
+<symbol id="i-alerta" viewBox="0 0 24 24"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18v.5"/></symbol>
+<symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-mapa" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></symbol>
+<symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol>
+<symbol id="i-luna" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></symbol>
+<symbol id="i-impresora" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H4a1 1 0 01-1-1v-6a2 2 0 012-2h14a2 2 0 012 2v6a1 1 0 01-1 1h-2"/><rect x="6" y="14" width="12" height="7"/></symbol>
+<symbol id="i-ayuda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 114 2c-.9.6-1.5 1-1.5 2M12 17v.5"/></symbol>
+<symbol id="i-objetivo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+</defs></svg>
+
+<div id="mj" role="status" hidden><svg class="ic"><use href="#i-alerta"/></svg><span>Se requiere acceso a internet para ver las fórmulas.</span><button aria-label="Cerrar aviso" onclick="this.parentNode.hidden=true"><svg class="ic"><use href="#i-cerrar"/></svg></button></div>
+
+<div id="bar" class="noprint">
+ <div class="r1"><span class="lbl"><svg class="ic"><use href="#i-reloj"/></svg>Modo de tiempo</span><div id="modes" role="group" aria-label="Modo de tiempo"></div>
+  <div class="tools">
+   <button class="ib" id="btn-help" title="Tutorial" aria-label="Tutorial"><svg class="ic"><use href="#i-ayuda"/></svg></button>
+   <button class="ib" id="btn-prac" title="Imprimir hoja de práctica" aria-label="Imprimir hoja de práctica"><svg class="ic"><use href="#i-lista"/></svg></button>
+   <button class="ib" id="btn-print" title="Imprimir guía" aria-label="Imprimir guía"><svg class="ic"><use href="#i-impresora"/></svg></button>
+   <button class="ib" id="btn-theme" aria-label="Cambiar tema"><svg class="ic"><use href="#i-luna"/></svg></button>
+  </div></div>
+ <nav id="topnav" aria-label="Secciones"></nav>
+</div>
+
+<div class="layout">
+<main>
+<header class="portada" id="portada">
+ <div class="marca">SÍNTESIS</div>
+ <div class="grado">12vo — Instituto Bern Bautista Bilingüe</div>
+ <h1>Gestión Empresarial — TIC, SIA, Grupos y Liderazgo, Innovación</h1>
+ <p class="sub">Para el examen con la profesora Hilary: casos de estudio, desarrollo, pareo y selección múltiple.</p>
+ <div class="chips">
+  <span class="chip"><svg class="ic"><use href="#i-objetivo"/></svg>Gestión Empresarial</span>
+  <span class="chip"><svg class="ic"><use href="#i-lista"/></svg>Casos, desarrollo, pareo, selección</span>
+  <span class="chip"><svg class="ic"><use href="#i-reloj"/></svg>Examen: lunes</span>
+  <span class="chip"><svg class="ic"><use href="#i-check"/></svg>Modo: Normal</span>
+ </div>
+ <div class="linea">12 ítems de práctica · 10 marcados como Probable · aprox. 3 a 4 horas de estudio repartidas en el fin de semana</div>
+ <div class="ids">12J_GESTION_TIC-SIA-GRUPOS-INNOVACION_CONCEPTO-C35E15P30V20</div>
+</header>
+
+<section class="sec" id="s-aviso" data-t="Aviso">
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Lee esto antes de empezar</h4>
+ <p>Las secciones de <strong>TIC</strong> y <strong>SIA</strong> están construidas directamente sobre tus apuntes de clase (15/9, 29/9 y octubre 2026), igual que la parte de <strong>Grupos</strong> (29/11/2026). La sección de <strong>Liderazgo</strong> no tiene apuntes tuyos más allá de la mención de "liderazgo participativo" dentro de Enfoque humano, y la sección de <strong>Innovación en la organización</strong> no tiene apuntes tuyos en absoluto. Ambas fueron construidas con conocimiento general de administración de empresas para que no llegues con el tema en blanco, pero debes verificarlas y completarlas con lo que la profesora Hilary dé en clase antes del lunes. Donde aplica, verás esta misma caja de advertencia repetida dentro de esas secciones.</p>
+ </div>
+</section>
+
+<section class="sec" id="s-tic" data-t="TIC">
+ <h2>1. TIC en la organización</h2>
+
+ <div class="box b-ok" data-modos="urgente,crisis"><h4><svg class="ic"><use href="#i-objetivo"/></svg>Resumen esencial (20% que resuelve el 80% de las preguntas)</h4>
+ <p><strong>TIC</strong>: herramientas tecnológicas para crear, transmitir, almacenar y compartir información. Hay 3 etapas: <strong>tradicional</strong> (cartas, memorandos, teléfono fijo), <strong>digital</strong> (correo, chats, videoconferencia) y <strong>móvil-colaborativa</strong> (apps, redes sociales, nube). En un caso, clasifica según qué herramientas usa la empresa, no según si "parece moderna". Regla de oro: la tecnología no garantiza comunicación efectiva por sí sola; debe ser clara, precisa, oportuna, respetuosa y adecuada al receptor.</p></div>
+
+ <div class="box" data-modos="normal,corto"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Definición</h4>
+ <p>Las <strong>TIC (Tecnologías de la Información y la Comunicación)</strong> son el conjunto de herramientas, sistemas, dispositivos y recursos tecnológicos que permiten crear, transmitir, recibir, almacenar y compartir información.</p></div>
+
+ <div class="box b-ok" data-modos="normal,corto"><h4><svg class="ic"><use href="#i-check"/></svg>Importancia de las TIC en la empresa</h4>
+ <ul><li>Mejoran la velocidad de transmisión de información.</li><li>Reducen costos al disminuir el uso de papel.</li><li>Mejoran la coordinación para compartir información y tareas.</li><li>Facilitan el trabajo entre personas en distintos lugares.</li><li>Mejoran el servicio al cliente.</li><li>Facilitan la toma de decisiones.</li></ul></div>
+
+ <div data-modos="normal,corto">
+ <h3>Evolución de la comunicación empresarial</h3>
+ <svg viewBox="0 0 700 220" role="img" aria-labelledby="t1 d1"><title id="t1">Línea de tiempo de la evolución de la comunicación</title><desc id="d1">Tres etapas: tradicional, digital y móvil-colaborativa, cada una con sus herramientas características.</desc>
+  <defs><marker id="arw1" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--az)"/></marker></defs>
+  <line x1="40" y1="110" x2="650" y2="110" stroke="var(--az)" stroke-width="2" marker-end="url(#arw1)"/>
+  <circle cx="100" cy="110" r="8" fill="var(--n1)"/><circle cx="350" cy="110" r="8" fill="var(--n2)"/><circle cx="580" cy="110" r="8" fill="var(--n3)"/>
+  <text x="100" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Tradicional</text>
+  <text x="100" y="90" text-anchor="middle" font-size="12" fill="var(--mu)">Cartas, memorandos,</text>
+  <text x="100" y="105" text-anchor="middle" font-size="12" fill="var(--mu)">teléfono fijo</text>
+  <text x="100" y="150" text-anchor="middle" font-size="12" fill="var(--mu)">Más papel, más lenta,</text>
+  <text x="100" y="165" text-anchor="middle" font-size="12" fill="var(--mu)">difícil a distancia</text>
+  <text x="350" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Digital</text>
+  <text x="350" y="90" text-anchor="middle" font-size="12" fill="var(--mu)">Correo, páginas web,</text>
+  <text x="350" y="105" text-anchor="middle" font-size="12" fill="var(--mu)">chats, videoconferencias</text>
+  <text x="580" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Móvil y colaborativa</text>
+  <text x="580" y="90" text-anchor="middle" font-size="12" fill="var(--mu)">Apps, redes sociales,</text>
+  <text x="580" y="105" text-anchor="middle" font-size="12" fill="var(--mu)">nube, plataformas</text>
+ </svg>
+ </div>
+
+ <div class="box b-w" data-modos="normal,corto"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo, no confundir: Comunicación tradicional vs digital vs móvil-colaborativa</h4>
+ <p>No es solo "antes vs ahora": son 3 etapas con herramientas propias. Si un caso de estudio menciona una empresa que solo usa memorandos impresos, está en etapa tradicional aunque tenga computadoras; si usa correo y videoconferencia pero no apps móviles de equipo, está en etapa digital.</p></div>
+
+ <div data-modos="normal">
+ <h3>Herramientas de comunicación empresarial</h3>
+ <div class="tw"><table><tr><th>Herramienta</th><th>Función principal</th><th>Riesgo o problema típico</th></tr>
+ <tr><td>Correo electrónico</td><td>Enviar/recibir documentos, cotizaciones, coordinar reuniones</td><td>Redacción poco clara, saturación de mensajes</td></tr>
+ <tr><td>Mensajería instantánea</td><td>Coordinar equipos, resolver dudas rápido</td><td>Rapidez no garantiza buena comunicación; mal redactado causa interpretaciones incorrectas</td></tr>
+ <tr><td>Videoconferencias</td><td>Reuniones, capacitaciones, entrevistas remotas</td><td>Conexión tardía, mal uso de micrófono/cámara</td></tr>
+ <tr><td>Redes sociales</td><td>Promocionar, atender clientes, construir marca</td><td>Dejaron de ser solo entretenimiento</td></tr>
+ <tr><td>Plataformas colaborativas</td><td>Organizar tareas, asignar responsabilidades</td><td>-</td></tr>
+ <tr><td>Almacenamiento en la nube</td><td>Acceso y colaboración en archivos (ej. Google Drive, Dropbox)</td><td>Pérdida de acceso, contraseñas inseguras, acceso no autorizado</td></tr>
+ <tr><td>Inteligencia artificial</td><td>Redactar, resumir, traducir, chatbots, analizar datos</td><td>-</td></tr>
+ </table></div>
+ </div>
+
+ <div class="box b-t" data-modos="normal,corto"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Comunicación efectiva utilizando tecnología</h4>
+ <p>La tecnología por sí sola no garantiza una buena comunicación. Debe ser: clara, precisa, oportuna, respetuosa y adecuada al receptor.</p></div>
+
+ <div class="box b-x" data-modos="normal"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Las TIC en la vida diaria</h4>
+ <p>No se limitan a computadoras y celulares: muebles y electrodomésticos inteligentes (mesas de noche que cargan el celular, cafeteras inteligentes) también son TIC. En el salón de clases: libros digitales, robótica, programas de diseño, pizarras digitales, impresión 3D, realidad virtual y aumentada. Las TIC son <strong>transversales</strong>: se usan en escuelas, trabajos y política.</p></div>
+</section>
+
+<section class="sec" id="s-sia" data-t="SIA">
+ <h2>2. Sistemas de Información Administrativos (SIA)</h2>
+ <div class="box"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Definición</h4>
+ <p>Un <strong>SIA</strong> es un conjunto organizado de personas, tecnología, datos, procedimientos y recursos que trabajan juntos para recoger, procesar, almacenar y distribuir información útil para la toma de decisiones, planificación, control y dirección dentro de una empresa. Función principal: obtener información para facilitar la toma de decisiones.</p></div>
+
+ <svg viewBox="0 0 680 260" role="img" aria-labelledby="t2 d2"><title id="t2">Componentes de un SIA</title><desc id="d2">Cinco componentes: personas, datos, procesos, tecnología y retroalimentación, organizados alrededor del sistema central.</desc>
+  <circle cx="340" cy="130" r="55" fill="var(--azc)" stroke="var(--az)" stroke-width="2"/><text x="340" y="126" text-anchor="middle" font-size="13" font-weight="700" fill="var(--azo)">SIA</text><text x="340" y="142" text-anchor="middle" font-size="11" fill="var(--azo)">sistema central</text>
+  <g font-size="12" fill="var(--tx)">
+   <rect x="20" y="20" width="140" height="44" rx="8" fill="var(--sf)" stroke="var(--bd)"/><text x="90" y="38" text-anchor="middle" font-weight="700">Personas</text><text x="90" y="54" text-anchor="middle" font-size="10" fill="var(--mu)">gerentes, analistas, empleados</text>
+   <rect x="520" y="20" width="140" height="44" rx="8" fill="var(--sf)" stroke="var(--bd)"/><text x="590" y="38" text-anchor="middle" font-weight="700">Datos</text><text x="590" y="54" text-anchor="middle" font-size="10" fill="var(--mu)">ventas, inventario, clientes</text>
+   <rect x="20" y="196" width="140" height="44" rx="8" fill="var(--sf)" stroke="var(--bd)"/><text x="90" y="214" text-anchor="middle" font-weight="700">Procesos</text><text x="90" y="230" text-anchor="middle" font-size="10" fill="var(--mu)">transforman datos en info</text>
+   <rect x="520" y="196" width="140" height="44" rx="8" fill="var(--sf)" stroke="var(--bd)"/><text x="590" y="214" text-anchor="middle" font-weight="700">Tecnología</text><text x="590" y="230" text-anchor="middle" font-size="10" fill="var(--mu)">hardware, software, redes</text>
+   <rect x="270" y="196" width="140" height="44" rx="8" fill="var(--sf)" stroke="var(--bd)"/><text x="340" y="214" text-anchor="middle" font-weight="700">Retroalimentación</text><text x="340" y="230" text-anchor="middle" font-size="10" fill="var(--mu)">evalúa resultados</text>
+  </g>
+  <line x1="160" y1="42" x2="285" y2="110" stroke="var(--bd)" stroke-width="1.5"/>
+  <line x1="520" y1="42" x2="395" y2="110" stroke="var(--bd)" stroke-width="1.5"/>
+  <line x1="160" y1="218" x2="285" y2="155" stroke="var(--bd)" stroke-width="1.5"/>
+  <line x1="520" y1="218" x2="395" y2="155" stroke="var(--bd)" stroke-width="1.5"/>
+  <line x1="340" y1="196" x2="340" y2="185" stroke="var(--bd)" stroke-width="1.5"/>
+ </svg>
+
+ <h3>Funciones de un SIA</h3>
+ <svg viewBox="0 0 680 120" role="img" aria-labelledby="t3 d3"><title id="t3">Flujo de funciones de un SIA</title><desc id="d3">Cuatro pasos en secuencia: recibir, almacenar, procesar y distribuir.</desc>
+  <defs><marker id="arw2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--az)"/></marker></defs>
+  <g font-size="13" fill="var(--tx)" font-weight="700">
+   <rect x="10" y="40" width="140" height="44" rx="8" fill="var(--vec)" stroke="var(--ve)"/><text x="80" y="66" text-anchor="middle">1. Recibir</text>
+   <rect x="190" y="40" width="140" height="44" rx="8" fill="var(--azc)" stroke="var(--az)"/><text x="260" y="66" text-anchor="middle">2. Almacenar</text>
+   <rect x="370" y="40" width="140" height="44" rx="8" fill="var(--amc)" stroke="var(--am)"/><text x="440" y="66" text-anchor="middle">3. Procesar</text>
+   <rect x="530" y="40" width="140" height="44" rx="8" fill="var(--lac)" stroke="var(--la)"/><text x="600" y="66" text-anchor="middle">4. Distribuir</text>
+  </g>
+  <line x1="150" y1="62" x2="186" y2="62" stroke="var(--az)" stroke-width="2" marker-end="url(#arw2)"/>
+  <line x1="330" y1="62" x2="366" y2="62" stroke="var(--az)" stroke-width="2" marker-end="url(#arw2)"/>
+  <line x1="510" y1="62" x2="526" y2="62" stroke="var(--az)" stroke-width="2" marker-end="url(#arw2)"/>
+ </svg>
+
+ <h3>Tipos de sistemas de información (por propósito)</h3>
+ <div class="tw"><table><tr><th>Tipo</th><th>Qué hace</th><th>Ejemplo</th></tr>
+ <tr><td>Procesamiento de transacciones</td><td>Registra automáticamente las operaciones diarias</td><td>Facturación, control de inventarios, registro de ventas</td></tr>
+ <tr><td>Información gerencial (MIS)</td><td>Evalúa desempeño y facilita la administración</td><td>Reportes semanales de ventas y desempeño</td></tr>
+ <tr><td>Apoyo a la decisión</td><td>Analiza datos para elegir entre alternativas o estrategias</td><td>Programa que analiza datos para elegir estrategia de mercado</td></tr>
+ </table></div>
+
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo, no confundir: Sistema de usos específicos vs ERP</h4>
+ <div class="tw"><table><tr><th>Sistema de usos específicos</th><th>Sistema ERP</th></tr>
+ <tr><td>Diseñado exclusivamente para un sector (ej. una guardería: estudiantes, proveedores, cobranza)</td><td>Genérico, integra TODAS las áreas de cualquier empresa</td></tr>
+ <tr><td>No centraliza otras áreas fuera de su función</td><td>Centraliza producción, ventas, logística, compras, finanzas, atención al cliente</td></tr>
+ </table></div>
+ <p>Si el caso de estudio describe un software hecho a la medida de un solo tipo de negocio, es de usos específicos. Si integra varios departamentos de cualquier empresa, es ERP.</p></div>
+
+ <div class="box b-x"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Ejemplo de aplicación: SIA en un colegio cristiano</h4>
+ <p>Registra asistencia de estudiantes y personal, controla inventario de útiles, lleva contabilidad y pagos, administra desempeño del personal y elabora reportes mensuales de desempeño académico. Resultado: la dirección toma decisiones más rápido y mantiene mejor orden institucional.</p></div>
+
+ <div class="box"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Términos clave</h4><p><strong>SIA</strong>: Sistema de Información Administrativo. <strong>MIS</strong>: Management Information System (Sistema de Información Gerencial). Todo software de administración cumple una función.</p></div>
+
+ <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Beneficios de los SIA</h4>
+ <ul><li>Mejora la comunicación interna.</li><li>Reduce costos de inventario.</li><li>Incrementa la satisfacción del cliente.</li><li>Permite identificar y corregir errores.</li><li>Contribuye al crecimiento de la empresa.</li><li>Anticipa necesidades de producción.</li></ul></div>
+</section>
+
+<section class="sec" id="s-grupos" data-t="Grupos y liderazgo">
+ <h2>3. Grupos y liderazgo en la organización</h2>
+ <div class="box"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Definición: grupo de trabajo</h4>
+ <p>Conjunto de personas de una organización que interactúan dentro de actividades o espacios determinados, tienen objetivos y mantienen relaciones para desarrollarse. Las personas pertenecen a distintos grupos según responsabilidades, habilidades, funciones e intereses.</p></div>
+
+ <h3>Tipos de grupos</h3>
+ <div class="tw"><table><tr><th>Grupos formales</th><th>Grupos informales</th></tr>
+ <tr><td>Establecidos oficialmente por la empresa para funciones y objetivos específicos</td><td>Surgen espontáneamente por relaciones personales o intereses compartidos</td></tr>
+ <tr><td>Estructura definida, responsabilidades asignadas, generalmente con líder</td><td>No necesariamente aparecen en el organigrama</td></tr>
+ <tr><td>Están establecidos en la organización de la empresa</td><td>Se forman de manera natural</td></tr>
+ <tr><td>Ej: Depto. de Recursos Humanos, equipo de ventas, Comité de Seguridad</td><td>Ej: compañeros que almuerzan juntos, grupo deportivo de la oficina</td></tr>
+ </table></div>
+
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo, no confundir: Grupo de trabajo vs equipo de trabajo</h4>
+ <div class="tw"><table><tr><th>Grupo de trabajo</th><th>Equipo de trabajo</th></tr>
+ <tr><td>Integrantes pueden trabajar de forma individual</td><td>Integrantes trabajan de manera coordinada</td></tr>
+ <tr><td>Cada persona puede tener objetivos particulares</td><td>Existe un objetivo común</td></tr>
+ <tr><td>Responsabilidad suele ser individual</td><td>Responsabilidad individual Y compartida</td></tr>
+ <tr><td>Colaboración puede ser limitada</td><td>Cooperación es fundamental</td></tr>
+ </table></div>
+ <p>Esta es una de las comparaciones más probables de pareo: todo "grupo formal" no es automáticamente un "equipo" — lo es solo si además coordina esfuerzos hacia un objetivo común con responsabilidad compartida.</p></div>
+
+ <div class="box b-x"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Enfoque humano en la organización (apoyo a liderazgo)</h4>
+ <p>Perspectiva que reconoce a las personas como el elemento más importante de la organización: el rendimiento no depende solo de recursos económicos o tecnológicos, sino de la motivación, satisfacción y participación de los colaboradores. Incluye reconocimiento de las personas, motivación laboral, comunicación efectiva, trabajo en equipo, <strong>liderazgo participativo</strong> y desarrollo personal y profesional. Principios de motivación laboral: reconocimiento, crecimiento profesional, remuneración, seguridad laboral, ambiente laboral, autonomía.</p></div>
+
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Sección sin apuntes de la profesora: Liderazgo</h4>
+ <p>Lo que sigue sobre tipos de liderazgo NO proviene de tus apuntes ni de los de la profesora Hilary (solo tienes la mención de "liderazgo participativo" dentro de Enfoque humano). Está construido con conocimiento general de administración de empresas para que tengas una base de estudio, pero debes contrastarlo y completarlo con lo que la profesora presente en clase antes del examen.</p></div>
+
+ <div class="box"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Liderazgo: definición general</h4>
+ <p>El liderazgo es la capacidad de influir, guiar y motivar a un grupo de personas hacia el logro de objetivos comunes dentro de la organización.</p></div>
+
+ <svg viewBox="0 0 680 230" role="img" aria-labelledby="t4 d4"><title id="t4">Estilos de liderazgo según el grado de participación del equipo</title><desc id="d4">Tres estilos en una escala: autocrático, democrático o participativo, y liberal o laissez-faire.</desc>
+  <line x1="60" y1="150" x2="620" y2="150" stroke="var(--bd)" stroke-width="2"/>
+  <circle cx="110" cy="150" r="9" fill="var(--n3)"/><circle cx="340" cy="150" r="9" fill="var(--n2)"/><circle cx="570" cy="150" r="9" fill="var(--n1)"/>
+  <text x="110" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Autocrático</text>
+  <text x="110" y="120" text-anchor="middle" font-size="11" fill="var(--mu)">Decide solo,</text>
+  <text x="110" y="134" text-anchor="middle" font-size="11" fill="var(--mu)">control centralizado</text>
+  <text x="340" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Democrático</text>
+  <text x="340" y="120" text-anchor="middle" font-size="11" fill="var(--mu)">Consulta al equipo,</text>
+  <text x="340" y="134" text-anchor="middle" font-size="11" fill="var(--mu)">decisión compartida</text>
+  <text x="570" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="var(--tx)">Liberal</text>
+  <text x="570" y="120" text-anchor="middle" font-size="11" fill="var(--mu)">Delega casi todo,</text>
+  <text x="570" y="134" text-anchor="middle" font-size="11" fill="var(--mu)">poca supervisión</text>
+  <text x="110" y="185" text-anchor="middle" font-size="11" fill="var(--mu)">Útil en crisis o</text>
+  <text x="110" y="198" text-anchor="middle" font-size="11" fill="var(--mu)">equipos nuevos</text>
+  <text x="340" y="185" text-anchor="middle" font-size="11" fill="var(--mu)">Participativo (enlaza con</text>
+  <text x="340" y="198" text-anchor="middle" font-size="11" fill="var(--mu)">enfoque humano)</text>
+  <text x="570" y="185" text-anchor="middle" font-size="11" fill="var(--mu)">Útil con equipos</text>
+  <text x="570" y="198" text-anchor="middle" font-size="11" fill="var(--mu)">muy expertos</text>
+ </svg>
+
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo, no confundir: Autocrático vs democrático/participativo vs liberal</h4>
+ <p>La diferencia clave para un caso de estudio es <strong>quién decide</strong>: en autocrático decide solo el líder; en democrático/participativo el líder consulta y decide con el equipo; en liberal el líder delega la decisión casi por completo. Un caso que describe a un gerente que "impone decisiones sin consultar" es autocrático, aunque sea amable al comunicarlas.</p></div>
+</section>
+
+<section class="sec" id="s-innovacion" data-t="Innovación">
+ <h2>4. Innovación en la organización</h2>
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Sección sin apuntes propios ni de la profesora</h4>
+ <p>No compartiste apuntes de este tema. Todo lo siguiente es conocimiento general de administración de empresas, no el criterio específico de la profesora Hilary. Complétalo y corrígelo con lo que ella presente antes del examen.</p></div>
+
+ <div class="box"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Definición</h4>
+ <p>La innovación en la organización es el proceso de generar, desarrollar e implementar ideas, productos, servicios o procesos nuevos (o significativamente mejorados) que agreguen valor a la empresa y a sus clientes.</p></div>
+
+ <h3>Tipos de innovación</h3>
+ <div class="tw"><table><tr><th>Tipo</th><th>Qué cambia</th><th>Ejemplo</th></tr>
+ <tr><td>De producto</td><td>El bien o servicio que se ofrece</td><td>Una empresa de alimentos lanza una nueva línea sin azúcar</td></tr>
+ <tr><td>De proceso</td><td>La forma de producir o entregar</td><td>Una fábrica automatiza una línea de ensamblaje</td></tr>
+ <tr><td>De modelo de negocio</td><td>La forma en que la empresa genera y captura valor</td><td>Una tienda física agrega venta por suscripción mensual</td></tr>
+ <tr><td>Organizacional</td><td>La estructura o forma de gestionar a las personas</td><td>Una empresa adopta equipos autogestionados en vez de jerarquía rígida</td></tr>
+ </table></div>
+
+ <div class="box b-w"><h4><svg class="ic"><use href="#i-alerta"/></svg>Ojo, no confundir: Innovación de producto vs de proceso</h4>
+ <p>Si el caso describe algo que el cliente nota directamente (un producto nuevo, una característica nueva), es de producto. Si describe un cambio interno que el cliente no ve directamente pero que mejora costo, velocidad o calidad, es de proceso.</p></div>
+
+ <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Relación con TIC y SIA</h4>
+ <p>Muchas innovaciones de proceso y de modelo de negocio hoy dependen de TIC (automatización, IA, nube) y de un SIA que centralice los datos necesarios para decidir dónde innovar. Un caso de estudio puede pedir identificar si una empresa está innovando apoyándose en TIC/SIA o si solo está digitalizando sin cambiar realmente su proceso.</p></div>
+</section>
+
+<section class="sec" id="s-practica" data-t="Práctica">
+ <h2>Ítems de práctica</h2>
+
+ <article class="item" id="p1" data-nivel="1" data-t="TIC: definición">
+  <div class="item-h"><span>Ítem 1 — Selección múltiple</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">TIC — definición e importancia</div>
+   <p>¿Cuál de las siguientes NO es una ventaja directa mencionada de las TIC en la empresa? a) Reducir costos de papel. b) Mejorar la velocidad de transmisión de información. c) Garantizar automáticamente ganancias en ventas. d) Facilitar la toma de decisiones.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Revisa la lista de importancia de las TIC en tus apuntes: velocidad, costos, coordinación, trabajo a distancia, servicio al cliente y toma de decisiones. Ninguna de ellas garantiza resultados de negocio por sí sola.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Compara cada opción contra la lista textual de importancia de las TIC.</div>
+     <div class="paso">a, b y d aparecen explícitamente en los apuntes. c no aparece y además es una afirmación demasiado fuerte: ninguna tecnología garantiza ganancias por sí sola.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>c) Garantizar automáticamente ganancias en ventas.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>c</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>En selección múltiple, desconfía de la opción que suena absoluta ("garantiza", "siempre", "nunca"): rara vez es la correcta en temas de gestión.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p2" data-nivel="2" data-t="TIC: pareo de herramientas">
+  <div class="item-h"><span>Ítem 2 — Pareo</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">TIC — herramientas de comunicación</div>
+   <p>Parea cada herramienta con su riesgo o limitación principal según tus apuntes: (1) Mensajería instantánea, (2) Almacenamiento en la nube, (3) Correo electrónico. (a) Pérdida de acceso a cuentas o contraseñas inseguras. (b) Saturación de mensajes o equivocarse al enviar. (c) Rapidez que no garantiza buena comunicación.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Este pareo confunde fácilmente "equivocarse al enviar" (correo) con "rapidez sin buena comunicación" (mensajería), porque ambos suenan a "error humano". La diferencia es que en mensajería el problema es la velocidad/informalidad, y en correo es el error de envío o redacción puntual.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Mensajería instantánea: el riesgo textual es que "la rapidez no siempre significa buena comunicación", generando interpretaciones incorrectas → (c).</div>
+     <div class="paso">Almacenamiento en la nube: desventajas listadas son pérdida de acceso, contraseñas inseguras, acceso no autorizado → (a).</div>
+     <div class="paso">Correo electrónico: desventajas listadas son equivocarse al enviar, redacción poco clara, saturación → (b).</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>1-c, 2-a, 3-b</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>1-c, 2-a, 3-b</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>En pareos de esta profesora, memoriza el riesgo EXACTO de cada herramienta tal como aparece en los apuntes, no una versión genérica tuya: "saturación de mensajes" y "rapidez sin buena comunicación" son fácilmente intercambiables si no los fijaste bien.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p3" data-nivel="3" data-modos="normal,corto,urgente" data-t="TIC: caso de estudio">
+  <div class="item-h"><span>Ítem 3 — Caso de estudio</span><span class="nivel" role="img" aria-label="Nivel 3 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">TIC — etapas de la comunicación</div>
+   <p>Una empresa familiar panameña de repostería siempre coordinó pedidos con memorandos impresos entre sus dos sucursales. El año pasado instaló Internet y empezó a usar correo electrónico y videollamadas para coordinar producción entre sucursales. Identifica en qué etapa de evolución de la comunicación se encuentra ahora la empresa y justifica tu respuesta con los elementos del caso.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Este es el tipo exacto de caso que la profesora evalúa: dar una situación narrativa y pedir identificar el concepto correcto, no solo definirlo. Hay que localizar las pistas (memorandos impresos = pasado; correo y videollamadas = presente) y mapearlas a las 3 etapas.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Antes del cambio, la empresa usaba memorandos impresos entre sucursales, lo cual corresponde a las herramientas típicas de la comunicación tradicional.</div>
+     <div class="paso">Con la llegada de Internet, la empresa incorporó correo electrónico y videollamadas, que son herramientas propias de la comunicación digital.</div>
+     <div class="paso">Aunque la empresa utiliza tecnología digital, el caso no menciona el uso de aplicaciones móviles, redes sociales corporativas ni plataformas colaborativas en la nube, elementos que caracterizan específicamente a la etapa móvil y colaborativa.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>La empresa se encuentra actualmente en la etapa de comunicación digital, ya que migró de herramientas tradicionales (memorandos impresos) a herramientas digitales (correo electrónico y videollamadas), pero aún no incorpora elementos propios de la etapa móvil y colaborativa, como aplicaciones de mensajería, redes sociales empresariales o almacenamiento en la nube.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Etapa de comunicación digital, justificada por correo y videollamadas tras dejar los memorandos impresos, y por la ausencia de herramientas móviles/colaborativas.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Término técnico exacto: nombra la etapa con su nombre completo ("comunicación digital"), no solo "ya es moderna". Conector lógico clave: usa "ya que" o "debido a que" para unir la clasificación con la evidencia del caso. Error a evitar: no basta con decir en qué etapa está; hay que decir explícitamente por qué NO está en la etapa siguiente, citando lo que falta.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p4" data-nivel="1" data-t="SIA: definición">
+  <div class="item-h"><span>Ítem 4 — Selección múltiple</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">SIA — función principal</div>
+   <p>La función principal de un SIA es: a) Reemplazar a los gerentes en la toma de decisiones. b) Obtener información para facilitar la toma de decisiones. c) Eliminar por completo el papel en la empresa. d) Vender productos directamente al cliente.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Tus apuntes definen explícitamente la función principal del SIA: "obtener información para facilitar la toma de decisiones". Un SIA apoya a las personas, no las reemplaza.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Descarta a y c por ser extremos no mencionados en la definición.</div>
+     <div class="paso">Descarta d porque vender no es función de un SIA, sino posiblemente de un sistema de ventas apoyado por él.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b) Obtener información para facilitar la toma de decisiones.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Memoriza textualmente la frase "función principal" de cada sistema estudiado; suele ser la respuesta exacta a este tipo de pregunta.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p5" data-nivel="2" data-t="SIA: ERP vs específico">
+  <div class="item-h"><span>Ítem 5 — Desarrollo corto</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">SIA — tipos según aplicación</div>
+   <p>Explica la diferencia entre un sistema de usos específicos y un sistema ERP, citando un ejemplo de cada uno.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>El eje de la diferencia es alcance: un sistema específico se limita a un sector; un ERP integra todas las áreas de cualquier empresa.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Define el sistema de usos específicos: diseñado exclusivamente para las necesidades de un sector particular.</div>
+     <div class="paso">Da su ejemplo: una guardería, con un sistema diseñado para administrar estudiantes, organizar proveedores y automatizar la cobranza.</div>
+     <div class="paso">Define el ERP: sistema genérico que integra las diferentes áreas de la organización (producción, ventas, logística, compras, finanzas, atención al cliente) y centraliza la información.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Ver redacción modelo abajo.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Un sistema de usos específicos está diseñado exclusivamente para atender las necesidades de un sector determinado, como el caso de una guardería, cuyo sistema administra estudiantes, organiza proveedores y automatiza la cobranza. En cambio, un sistema ERP es genérico y está diseñado para integrar las distintas áreas de cualquier organización, como producción, ventas, logística, compras y finanzas, centralizando toda la información en un solo lugar y facilitando así la administración empresarial en su conjunto.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Término técnico exacto: usa "centraliza" e "integra" al hablar de ERP, son las palabras que la profesora probablemente busca. Conector lógico: "en cambio" marca el contraste de forma clara. Error a evitar: no describas el ERP solo como "un sistema grande"; nombra explícitamente las áreas que integra.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p6" data-nivel="2" data-t="SIA: pareo de tipos">
+  <div class="item-h"><span>Ítem 6 — Pareo</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">SIA — tipos por propósito</div>
+   <p>Parea el tipo de sistema con su ejemplo: (1) Procesamiento de transacciones, (2) Información gerencial, (3) Apoyo a la decisión. (a) Programa que analiza datos para elegir estrategia de mercado. (b) Reporte semanal de ventas y desempeño de empleados. (c) Facturación automática de una tienda.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Los tres tipos se confunden porque todos "usan datos". La clave es qué hacen con ellos: registrar (transacciones), evaluar desempeño (gerencial) o elegir entre alternativas (apoyo a la decisión).</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Facturación automática = registro de una operación diaria → procesamiento de transacciones (1-c).</div>
+     <div class="paso">Reporte de ventas y desempeño = evaluación del desempeño → información gerencial (2-b).</div>
+     <div class="paso">Analizar datos para elegir estrategia = elección entre alternativas → apoyo a la decisión (3-a).</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>1-c, 2-b, 3-a</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>1-c, 2-b, 3-a</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Pregúntate siempre: ¿este ejemplo registra, evalúa o decide? Esa palabra clave te da el tipo correcto sin memorizar listas largas.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p7" data-nivel="3" data-modos="normal,corto,urgente" data-t="SIA: caso de estudio">
+  <div class="item-h"><span>Ítem 7 — Caso de estudio</span><span class="nivel" role="img" aria-label="Nivel 3 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">SIA — componentes y funciones</div>
+   <p>Una cadena de farmacias panameñas implementó un sistema donde las cajeras registran cada venta, el sistema guarda automáticamente el historial de inventario, genera reportes semanales para los gerentes de sucursal y, si el inventario de un medicamento baja de cierto nivel, alerta al departamento de compras para reabastecer. Identifica al menos tres componentes del SIA presentes en el caso y explica qué función de un SIA corresponde al proceso de generar la alerta de reabastecimiento.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Este caso combina dos preguntas: identificar componentes (personas, datos, procesos, tecnología, retroalimentación) y clasificar una función específica (recibir, almacenar, procesar, distribuir). Hay que separar ambas partes de la respuesta con claridad.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Identifica personas: las cajeras y los gerentes de sucursal que usan el sistema.</div>
+     <div class="paso">Identifica datos: el historial de inventario y las ventas registradas.</div>
+     <div class="paso">Identifica tecnología: el software que registra ventas y genera reportes automáticamente.</div>
+     <div class="paso">Clasifica la alerta de reabastecimiento: el sistema procesa los datos de inventario y distribuye esa información como alerta al departamento de compras, por lo que corresponde a las funciones de procesar y distribuir.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Ver redacción modelo abajo.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>En el caso se identifican al menos tres componentes del SIA: las personas, representadas por las cajeras y los gerentes de sucursal; los datos, correspondientes al historial de ventas e inventario; y la tecnología, que corresponde al software que registra las operaciones y genera los reportes automáticamente. En cuanto a la alerta de reabastecimiento, esta corresponde a las funciones de procesar, ya que el sistema transforma los datos de inventario en información útil, y distribuir, ya que esa información se entrega al departamento de compras para que actúe en consecuencia.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Término técnico exacto: usa los nombres literales de los componentes y funciones (personas, datos, tecnología, procesar, distribuir), no sinónimos vagos. Conector lógico: "en cuanto a" sirve para pasar de la primera parte de la respuesta a la segunda. Error a evitar: no mezcles componentes con funciones en una sola lista; sepáralos claramente como pide la pregunta.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p8" data-nivel="1" data-t="Grupos: definición">
+  <div class="item-h"><span>Ítem 8 — Selección múltiple</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">Grupos — formales e informales</div>
+   <p>El Comité de Seguridad y Salud Ocupacional de una empresa es un ejemplo de: a) Grupo informal. b) Grupo formal. c) Equipo autogestionado. d) Innovación organizacional.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Tus apuntes listan el Comité de Seguridad y Salud Ocupacional explícitamente como ejemplo de grupo formal.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Verifica contra la lista de ejemplos de grupos formales en los apuntes.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b) Grupo formal.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Memoriza los 5 ejemplos de grupos formales tal cual los dio la profesora: RRHH, Mercadeo, Ventas, equipo de ventas, Comité de Seguridad.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p9" data-nivel="2" data-t="Grupos: grupo vs equipo">
+  <div class="item-h"><span>Ítem 9 — Desarrollo corto</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">Grupos — grupo vs equipo de trabajo</div>
+   <p>Explica la diferencia entre un grupo de trabajo y un equipo de trabajo, mencionando al menos dos criterios de comparación.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Usa la tabla comparativa de tus propios apuntes (objetivos, responsabilidad, coordinación, cooperación).</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">Elige dos criterios de la tabla: objetivos y responsabilidad.</div>
+     <div class="paso">Contrasta cada uno entre grupo y equipo.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Ver redacción modelo abajo.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>La principal diferencia entre un grupo de trabajo y un equipo de trabajo radica en el objetivo y en la responsabilidad. En un grupo de trabajo, cada integrante puede tener objetivos particulares y la responsabilidad suele ser individual, mientras que en un equipo de trabajo existe un objetivo común que todos persiguen de manera coordinada, y la responsabilidad es tanto individual como compartida. Por esta razón, la cooperación resulta fundamental en un equipo, mientras que en un grupo la colaboración puede ser más limitada.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Término técnico exacto: distingue "colaboración limitada" (grupo) de "cooperación fundamental" (equipo), son palabras distintas a propósito en los apuntes. Conector lógico: "mientras que" es ideal para contrastar los dos conceptos en una misma oración. Error a evitar: no digas solo "son distintos"; nombra explícitamente en qué se diferencian.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p10" data-nivel="3" data-t="Grupos: caso de estudio">
+  <div class="item-h"><span>Ítem 10 — Caso de estudio</span><span class="nivel" role="img" aria-label="Nivel 3 de 3"><i></i><i></i><i></i></span><span class="prob"><svg class="ic"><use href="#i-objetivo"/></svg>Probable</span></div>
+  <div class="item-b">
+   <div class="ancla">Grupos — formal/informal y grupo/equipo</div>
+   <p>En una empresa de logística, el Departamento de Ventas cumple metas mensuales, pero cada vendedor trabaja de forma independiente, con sus propias cuentas y sin coordinarse con los demás. Por otro lado, un grupo de empleados de distintas áreas que juegan fútbol los viernes decidió, por iniciativa propia, organizar una colecta para ayudar a un compañero enfermo, repartiéndose tareas y responsabilidades entre todos. Clasifica cada situación usando los conceptos de grupo formal, grupo informal, grupo de trabajo y equipo de trabajo, justificando cada clasificación.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Este caso cruza dos clasificaciones distintas a propósito: formal/informal (origen del grupo) y grupo/equipo (forma de trabajar). El Departamento de Ventas es formal pero funciona como grupo, no como equipo, lo cual suele sorprender si no se entienden ambas clasificaciones como independientes entre sí.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">El Departamento de Ventas está establecido oficialmente en la organización, por lo que es un grupo formal.</div>
+     <div class="paso">Sin embargo, cada vendedor trabaja de forma independiente, con objetivos y cuentas propias y sin coordinación, lo cual corresponde a las características de un grupo de trabajo, no de un equipo.</div>
+     <div class="paso">Los empleados que juegan fútbol los viernes y organizan la colecta no fueron establecidos por la empresa, sino que surgieron por relaciones e intereses compartidos, por lo que constituyen un grupo informal.</div>
+     <div class="paso">Al repartirse tareas y responsabilidades para lograr un objetivo común (ayudar al compañero), este grupo informal actuó como un equipo de trabajo en esa actividad específica.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Ver redacción modelo abajo.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>El Departamento de Ventas constituye un grupo formal, ya que está establecido oficialmente dentro de la organización de la empresa; sin embargo, dado que cada vendedor trabaja de manera independiente y sin coordinarse con los demás, funciona como un grupo de trabajo y no como un equipo. Por otro lado, los empleados que se reúnen a jugar fútbol constituyen un grupo informal, pues surgió espontáneamente por un interés compartido y no por disposición de la empresa; no obstante, al organizar la colecta repartiéndose tareas y responsabilidades hacia un objetivo común, este grupo informal se comportó como un equipo de trabajo en esa iniciativa puntual.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Término técnico exacto: usa las cuatro etiquetas completas (grupo formal, grupo informal, grupo de trabajo, equipo de trabajo) en la misma respuesta cuando el caso las cruza. Conector lógico: "sin embargo" y "no obstante" marcan que formal/informal NO determina automáticamente si es grupo o equipo. Error a evitar: no asumas que "formal" significa "equipo" ni que "informal" significa "grupo" — son dos clasificaciones independientes, como demuestra este caso.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p11" data-nivel="2" data-modos="normal,corto" data-t="Liderazgo: caso de estudio">
+  <div class="item-h"><span>Ítem 11 — Caso de estudio</span><span class="nivel" role="img" aria-label="Nivel 2 de 3"><i></i><i></i><i></i></span></div>
+  <div class="item-b">
+   <div class="ancla">Liderazgo — sin apuntes de la profesora, usar con cautela</div>
+   <p>Un gerente de restaurante decide por sí mismo todos los horarios y menús, sin pedir opinión al personal, porque considera que así se evitan errores y se ahorra tiempo. Identifica el estilo de liderazgo que ejerce y explica un riesgo de mantenerlo a largo plazo.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>Recuerda: este ítem usa conocimiento general, no el criterio de la profesora. La pista central del caso es "decide por sí mismo... sin pedir opinión", que apunta directamente a quién toma la decisión.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">El gerente toma todas las decisiones sin consultar al equipo, lo cual corresponde al estilo autocrático.</div>
+     <div class="paso">Un riesgo de sostener este estilo a largo plazo es la desmotivación del personal, al no sentirse escuchado ni partícipe de las decisiones que los afectan.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>Ver redacción modelo abajo.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>El gerente ejerce un liderazgo autocrático, ya que concentra la toma de decisiones en sí mismo sin consultar al personal. Mantener este estilo a largo plazo puede generar desmotivación en los colaboradores, pues al no participar en las decisiones que afectan su trabajo diario, pueden sentir que su opinión no es valorada, lo cual afecta negativamente su compromiso con la empresa.</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Verifica este concepto con la profesora antes del examen, ya que no proviene de tus apuntes de clase.</div></div></div></div>
+  </div>
+ </article>
+
+ <article class="item" id="p12" data-nivel="1" data-modos="normal,corto" data-t="Innovación: selección múltiple">
+  <div class="item-h"><span>Ítem 12 — Selección múltiple</span><span class="nivel" role="img" aria-label="Nivel 1 de 3"><i></i><i></i><i></i></span></div>
+  <div class="item-b">
+   <div class="ancla">Innovación — sin apuntes, usar con cautela</div>
+   <p>Una fábrica de textiles automatiza su línea de corte de tela, sin cambiar el producto final que vende. Esto es un ejemplo de: a) Innovación de producto. b) Innovación de proceso. c) Innovación de modelo de negocio. d) Grupo informal.</p>
+   <div class="tgrow">
+    <button class="tg" data-tg="exp" data-v="Ver explicación" data-o="Ocultar explicación" aria-expanded="false"><svg class="ic"><use href="#i-lupa"/></svg><span class="t">Ver explicación</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="sol" data-v="Ver solución paso a paso" data-o="Ocultar solución" aria-expanded="false"><svg class="ic"><use href="#i-lista"/></svg><span class="t">Ver solución paso a paso</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+    <button class="tg" data-tg="res" data-v="Ver respuesta" data-o="Ocultar respuesta" aria-expanded="false"><svg class="ic"><use href="#i-ojo"/></svg><span class="t">Ver respuesta</span><svg class="ic chev"><use href="#i-chevron"/></svg></button>
+   </div>
+   <div class="tgp" data-p="exp"><div class="tgi"><div>El producto que el cliente recibe no cambia; lo que cambia es cómo se fabrica internamente.</div></div></div>
+   <div class="tgp" data-p="sol"><div class="tgi"><div>
+     <div class="paso">El cliente no percibe ningún cambio en el producto final.</div>
+     <div class="paso">El cambio ocurre en la forma de producir (automatización de corte), lo cual es un cambio de proceso.</div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b) Innovación de proceso.</div></div></div></div>
+   <div class="tgp" data-p="res"><div class="tgi"><div>
+     <div class="box b-ok"><h4><svg class="ic"><use href="#i-check"/></svg>Respuesta final</h4>b</div>
+     <div class="box b-t"><h4><svg class="ic"><use href="#i-bombilla"/></svg>Lo que aprendiste</h4>Verifica este concepto con la profesora antes del examen, ya que no proviene de apuntes de clase.</div></div></div></div>
+  </div>
+ </article>
+</section>
+
+<section class="sec" id="s-cheat" data-t="Cheatsheet"><div class="cheat"><h2>Cheatsheet</h2>
+ <div class="tw"><table><tr><th>Tema</th><th>Lo esencial en una línea</th></tr>
+ <tr><td>TIC</td><td>Herramientas para crear/transmitir/almacenar información; 3 etapas: tradicional, digital, móvil-colaborativa.</td></tr>
+ <tr><td>SIA</td><td>Personas + datos + procesos + tecnología + retroalimentación → recibir, almacenar, procesar, distribuir. Específico = un sector; ERP = integra todas las áreas.</td></tr>
+ <tr><td>Grupos</td><td>Formal (oficial, estructura) vs informal (espontáneo). Grupo (individual) vs equipo (coordinado, objetivo común).</td></tr>
+ <tr><td>Liderazgo (sin confirmar)</td><td>Autocrático (decide solo) / democrático-participativo (consulta) / liberal (delega).</td></tr>
+ <tr><td>Innovación (sin confirmar)</td><td>Producto (lo que ve el cliente) / proceso (cómo se hace) / modelo de negocio / organizacional.</td></tr>
+ </table></div>
+</div></section>
+<footer id="fin"><div>SÍNTESIS · 12J_GESTION_TIC-SIA-GRUPOS-INNOVACION_CONCEPTO-C35E15P30V20</div><div>12J_GESTION_TIC-SIA-GRUPOS-INNOVACION_CONCEPTO-C35E15P30V20|T2D|E-MULTI|V-BASE|N1.0</div></footer>
+</main>
+<aside id="toc" class="noprint"><details><summary>Índice</summary><ol></ol></details></aside>
+</div>
+
+<nav id="minimap" class="noprint" aria-label="Progreso"></nav>
+<button id="mm-t" class="noprint" aria-label="Mostrar u ocultar minimapa"><svg class="ic"><use href="#i-mapa"/></svg></button>
+
+<dialog id="d-tour"><h2>¿Quieres un recorrido rápido?</h2><p>Dura menos de un minuto y te muestra cómo usar esta guía.</p>
+ <div class="dbtn"><button class="pri" id="tour-si">Sí, mostrarme</button><button id="tour-no">No, gracias</button></div></dialog>
+<dialog id="d-fb"><h2>¿Te sirvió esta guía?</h2><p>Tu opinión nos ayuda a mejorarla. Toma menos de dos minutos.</p>
+ <div class="dbtn"><a class="pri" id="fb-go" target="_blank" rel="noopener">Dar feedback</a><button id="fb-later">Más tarde</button></div></dialog>
+<div id="tour" hidden><div id="hl"></div><div id="tip" role="dialog" aria-live="polite"><p id="tp"></p><h3 id="tt"></h3><p id="tx"></p>
+ <div class="dbtn"><button id="tb">Anterior</button><button class="pri" id="tn">Siguiente</button><button id="ts">Saltar</button></div></div></div>
+
+<script id="cfg" type="application/json">
+{"modos":[{"id":"normal","label":"Normal +2 días","niveles":[1,2,3]},{"id":"corto","label":"Corto +1 día","niveles":[2,3]},{"id":"urgente","label":"Urgente >12 horas","niveles":[3]},{"id":"crisis","label":"Crisis <12 horas","niveles":[3]}],
+"modoInicial":"normal","tema":"GESTION EMPRESARIAL","recetaHumana":"12J_GESTION_TIC-SIA-GRUPOS-INNOVACION_CONCEPTO-C35E15P30V20","recetaSistema":"12J_GESTION_TIC-SIA-GRUPOS-INNOVACION_CONCEPTO-C35E15P30V20|T2D|E-MULTI|V-BASE|N1.0",
+"formUrl":"","prefill":{"receta":"entry.0000001","sistema":"entry.0000002","modo":"entry.0000003","tema":"entry.0000004"},"fbSeg":45}
+</script>
+<script>
+(function(){
+var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
+var cfg=JSON.parse($('#cfg').textContent),M=cfg.modos,cur,seen={},root=document.documentElement;
+function sg(k,v){try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch(e){}}
+var bt=$('#btn-theme');function paint(t){root.dataset.theme=t;$('use',bt).setAttribute('href',t==='dark'?'#i-sol':'#i-luna');bt.title=t==='dark'?'Modo claro':'Modo oscuro'}
+bt.onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';paint(t);sg('sint_tema',t)};paint(root.dataset.theme);
+var prev;function pre(){if(prev)return;prev=root.dataset.theme;root.dataset.theme='light'}function post(){if(prev){root.dataset.theme=prev;prev=null}document.body.classList.remove('pp')}
+addEventListener('beforeprint',pre);addEventListener('afterprint',post);matchMedia('print').addEventListener('change',function(e){e.matches?pre():post()});
+$('#btn-print').onclick=function(){print()};$('#btn-prac').onclick=function(){document.body.classList.add('pp');print()};
+M.forEach(function(m){var b=document.createElement('button');b.className='mb';b.dataset.m=m.id;b.textContent=m.label;b.onclick=function(){setMode(m.id)};$('#modes').appendChild(b)});
+function setMode(id){cur=M.filter(function(m){return m.id===id})[0]||M[0];
+ $$('.mb').forEach(function(b){b.classList.toggle('on',b.dataset.m===cur.id)});
+ $$('[data-nivel]').forEach(function(e){e.hidden=cur.niveles.indexOf(+e.dataset.nivel)<0});
+ $$('[data-modos]').forEach(function(e){e.hidden=e.dataset.modos.split(',').indexOf(cur.id)<0});build()}
+var io1,io2;
+function build(){var nav=$('#topnav'),ol=$('#toc ol'),mm=$('#minimap');nav.innerHTML=ol.innerHTML=mm.innerHTML='';
+ $$('.sec').forEach(function(s){if(s.hidden)return;var a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;nav.appendChild(a);
+  var li=document.createElement('li'),h='<a class="s" href="#'+s.id+'">'+s.dataset.t+'</a>',its=$$('.item',s).filter(function(i){return!i.hidden});
+  if(its.length)h+='<ul>'+its.map(function(i){return'<li><a href="#'+i.id+'">'+(i.dataset.t||i.id)+'</a></li>'}).join('')+'</ul>';li.innerHTML=h;ol.appendChild(li)});
+ $$('.item').forEach(function(i){if(i.hidden)return;var a=document.createElement('a');a.href='#'+i.id;a.title=i.dataset.t||i.id;if(seen[i.id])a.className='seen';mm.appendChild(a)});spy()}
+function spy(){[io1,io2].forEach(function(o){o&&o.disconnect()});
+ io1=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)$$('#topnav a,#toc a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-35% 0px -60% 0px'});
+ io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){seen[e.target.id]=1;var a=$('#minimap a[href="#'+e.target.id+'"]');a&&a.classList.add('seen')}})},{threshold:.4});
+ $$('.sec,.item').forEach(function(s){if(!s.hidden)(s.classList.contains('sec')?io1:io2).observe(s)})}
+$('#mm-t').onclick=function(){var m=$('#minimap');m.style.display=m.style.display==='none'?'':'none'};
+if(innerWidth>=1100)$('#toc details').open=true;
+document.addEventListener('click',function(e){var b=e.target.closest('.tg');if(!b)return;var p=$('.tgp[data-p="'+b.dataset.tg+'"]',b.closest('.item')),o=p.classList.toggle('open');
+ b.classList.toggle('open',o);b.setAttribute('aria-expanded',o);$('.t',b).textContent=o?b.dataset.o:b.dataset.v;if(o&&window.MathJax&&MathJax.typesetPromise)MathJax.typesetPromise([p])});
+var n=0,iv=setInterval(function(){if(window.MathJax&&MathJax.typesetPromise){clearInterval(iv);return}if(++n>=8||window.__mjFail||!navigator.onLine){$('#mj').hidden=false;clearInterval(iv)}},1000);
+addEventListener('offline',function(){$('#mj').hidden=false});
+var steps=[{s:'#modes',t:'Modo de tiempo',x:'Elige cuánto tiempo te queda. La guía muestra solo lo que conviene estudiar en ese tiempo.'},
+{s:'#topnav',t:'Secciones',x:'Salta a cualquier parte. La sección donde estás se resalta sola.'},
+{s:'.item .tgrow',t:'Tres botones por ítem',x:'Explicación, solución paso a paso y respuesta. Cada uno se abre por separado. Intenta resolverlo primero.'},
+{s:'#minimap',t:'Tu progreso',x:'Un punto por ítem. Se pinta cuando lo ves.'},
+{s:'#btn-theme',t:'Modo claro u oscuro',x:'Cámbialo cuando quieras.'},
+{s:'#btn-print',t:'Imprimir',x:'Imprime la guía conservando el formato.'}],act=[],ti=-1;
+function tour(){act=steps.filter(function(s){var e=$(s.s);return e&&e.getClientRects().length&&!e.closest('[hidden]')});if(!act.length)return;ti=0;$('#tour').hidden=false;go()}
+function go(){$(act[ti].s).scrollIntoView({block:'center'});place()}
+function place(){if(ti<0)return;var s=act[ti],r=$(s.s).getBoundingClientRect(),p=6,t=$('#tip');
+ $('#hl').style.cssText='top:'+(r.top-p)+'px;left:'+(r.left-p)+'px;width:'+(r.width+2*p)+'px;height:'+(r.height+2*p)+'px';
+ $('#tt').textContent=s.t;$('#tx').textContent=s.x;$('#tp').textContent=(ti+1)+' de '+act.length;$('#tn').textContent=ti===act.length-1?'Listo':'Siguiente';$('#tb').hidden=ti===0;
+ if(innerWidth<700)t.style.top=t.style.left='';else{var dn=r.bottom+p+t.offsetHeight+14<innerHeight;t.style.top=(dn?r.bottom+p+10:Math.max(8,r.top-p-10-t.offsetHeight))+'px';t.style.left=Math.min(Math.max(8,r.left),innerWidth-t.offsetWidth-8)+'px'}}
+function end(){ti=-1;$('#tour').hidden=true;sg('sint_tour','1')}
+function nx(d){if(ti+d>=act.length)return end();if(ti+d<0)return;ti+=d;go()}
+$('#tn').onclick=function(){nx(1)};$('#tb').onclick=function(){nx(-1)};$('#ts').onclick=end;$('#btn-help').onclick=tour;
+addEventListener('resize',place);addEventListener('scroll',place,true);
+addEventListener('keydown',function(e){if(ti<0)return;if(e.key==='Escape')end();if(e.key==='ArrowRight')nx(1);if(e.key==='ArrowLeft')nx(-1)});
+var dt=$('#d-tour');$('#tour-si').onclick=function(){dt.close();tour()};$('#tour-no').onclick=function(){dt.close()};dt.addEventListener('close',function(){sg('sint_tour','1')});
+var t0=Date.now(),fbDone=0,atEnd=0;
+function fb(){var d=$('#d-fb');if(fbDone||ti>=0||dt.open||!atEnd)return;
+ var w=cfg.fbSeg*1000-(Date.now()-t0);if(w>0)return setTimeout(fb,w);
+ if(!cfg.formUrl||cfg.formUrl.indexOf('{{')>-1)return;fbDone=1;
+ try{var u=new URL(cfg.formUrl),v={receta:cfg.recetaHumana,sistema:cfg.recetaSistema,modo:cur&&cur.label,tema:cfg.tema};u.searchParams.set('usp','pp_url');
+  Object.keys(cfg.prefill).forEach(function(k){if(v[k]&&cfg.prefill[k].indexOf('{{')<0)u.searchParams.set(cfg.prefill[k],v[k])});$('#fb-go').href=u.href}catch(e){$('#fb-go').href=cfg.formUrl}
+ d.showModal()}
+$('#fb-go').onclick=$('#fb-later').onclick=function(){$('#d-fb').close()};
+new IntersectionObserver(function(es){if(es[0].isIntersecting){atEnd=1;fb()}}).observe($('#fin'));
+setMode(cfg.modoInicial);if(!sg('sint_tour'))setTimeout(function(){if(!dt.open&&ti<0)dt.showModal()},700);
+})();
+</script>
+</body>
+</html>
